@@ -1,0 +1,10 @@
+{
+  "name": "Öğrenci ve Veli Bilgi Yönetim Sistemi",
+  "short_name": "Veli Rehberi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "lang": "tr",
+  "icons": []
+}

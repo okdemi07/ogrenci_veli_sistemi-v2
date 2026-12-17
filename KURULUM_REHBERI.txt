@@ -1,0 +1,16 @@
+ÖĞRENCİ VE VELİ BİLGİ YÖNETİM SİSTEMİ - HTTPS YAYIN PAKETİ
+=========================================================
+
+Paket İçeriği:
+1. index.html          -> Ana uygulama dosyası
+2. .htaccess           -> Apache sunucular için otomatik HTTPS yönlendirme ve güvenlik başlıkları
+3. nginx.conf.example  -> Nginx sunucular için örnek HTTPS yapılandırması
+4. robots.txt          -> Uygulamanın arama motorlarında indekslenmesini engeller
+5. manifest.json       -> Mobil cihazlarda "Ana Ekrana Ekle" (PWA) desteği için meta dosya
+
+Kurulum Adımları:
+1. Bu ZIP dosyasının içindeki tüm dosyaları web sunucunuzun kök dizinine (genellikle public_html veya www) yükleyin.
+2. Sunucunuzda geçerli bir SSL sertifikası (HTTPS) aktif olduğundan emin olun (örn. Let's Encrypt).
+3. Apache kullanıyorsanız .htaccess dosyası otomatik olarak HTTP isteklerini HTTPS'e yönlendirecektir.
+4. Nginx kullanıyorsanız nginx.conf.example dosyasındaki alan adı ve sertifika yollarını kendinize göre düzenleyip sunucu yapılandırmanıza ekleyin.
+5. Uygulama verileri tarayıcının localStorage alanında saklanır. Düzenli olarak uygulama içindeki "Dışa Aktar / Yedek" menüsünden .json yedeği almanız önerilir.
